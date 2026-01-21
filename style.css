@@ -1,0 +1,84 @@
+header{
+    background-color: aquamarine;
+    text-align: center;
+    padding: 10px;
+
+}
+footer{
+    background-color: aquamarine;
+    text-align: center;
+    padding: 10px;
+}
+nav{
+    overflow: hidden;
+    background-color: yellowgreen;
+}
+nav a{
+    float: left;
+    display: block;
+    color: azure;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+nav a:hover{
+    background-color:cadetblue;
+    color: black;
+}
+/* formatting hero section */
+.hero {
+    min-height: 500px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0,0, 0.6)
+
+    ),
+    url("AGRIC.4.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+
+}
+.hero-content{
+    max-width: 800px;
+    color: blanchedalmond;
+}
+.hero h2{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.hero h3{
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: yellow;
+}
+.hero-buttons{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.hero p{
+
+}
+body{
+    background-color: beige;
+}
+form{
+    margin: 100px;
+}
+input[type="text"],
+input[type="email"],
+textarea{
+    display: block;
+    padding: 10px;
+    width: 80%;
+    font-family: monospace;
+    text-transform: uppercase;
+}
